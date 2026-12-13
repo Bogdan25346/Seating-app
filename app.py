@@ -3,11 +3,7 @@ import os
 import random
 from flask import Flask, jsonify, render_template, request
 
-app = Flask(
-    __name__ if __name__ == "__main__" else None,
-    root_path=os.path.abspath(os.path.dirname(__file__)),
-    )
-
+app = Flask(__name__)
 
 def parse_restrictions(raw_text):
     """Перетворює текст обмежень у множину небажаних пар."""
