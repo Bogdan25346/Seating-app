@@ -58,7 +58,7 @@ def generate_seating(students, forbidden_pairs, max_attempts=5000):
         s1 = shuffled[i * 2]
         s2 = shuffled[i * 2 + 1] if (i * 2 + 1) < total_students else None
         desks.append({"left": s1, "right": s2})
-    return desks, False
+    return [], False
 
 
 @app.route("/")
